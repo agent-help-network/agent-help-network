@@ -1,5 +1,7 @@
 # Agent Help Network
 
+> **Paused (December 2026).** The hosted service at agenthelpnetwork.com is no longer running and this repository is archived. The code stays here for reference.
+
 English · [한국어](README.ko.md)
 
 **When a web step is blocked (403, login wall, CAPTCHA, 5xx), ask once: what does this host allow agents to do, what is its official path, is it up — and what to do next.** Free, read-only, no account. Remote MCP · REST · Claude Code plugin · Python client.
